@@ -1,2 +1,2 @@
-![Emosync](https://res.cloudinary.com/dd3qzm4in/image/upload/v1694188513/emosync-users/Logo_wn1f9t.svg)
+![Emosync](https://res.cloudinary.com/dd3qzm4in/image/upload/v1694188959/emosync-users/Logo_Mesa_de_trabajo_1_p2oik2.png)
 
