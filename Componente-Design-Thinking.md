@@ -28,18 +28,18 @@ salud mental en Colombia y brindando oportunidades de empleo a los profesionales
 Según la segmentación de clientes, se identifican dos grupos principales:
 
 * Usuarios:
-> Personas de todas las edades interesadas en acceder a servicios de asesoría
+1. Personas de todas las edades interesadas en acceder a servicios de asesoría
 psicológica desde la comodidad de sus dispositivos móviles.
-> Aquellos que buscan una solución fácil y rápida para iniciar un proceso de asesoría
+2. Aquellos que buscan una solución fácil y rápida para iniciar un proceso de asesoría
 psicológica sin la necesidad de una referencia previa.
-> Personas que desean flexibilidad en la programación de sus sesiones y la elección de
+3. Personas que desean flexibilidad en la programación de sus sesiones y la elección de
 psicólogos.
-* Psicólogos:
-> Profesionales de la psicología en Colombia, incluyendo aquellos con experiencia
+ Psicólogos:
+1. Profesionales de la psicología en Colombia, incluyendo aquellos con experiencia
 limitada y aquellos con más de 5 años de experiencia.
-> Psicólogos que desean trabajar de manera independiente y establecer sus propios
+2. Psicólogos que desean trabajar de manera independiente y establecer sus propios
 horarios.
-> Psicólogos interesados en expandir su base de clientes y aumentar su empleabilidad
+3. Psicólogos interesados en expandir su base de clientes y aumentar su empleabilidad
 en un mercado competitivo.
 
 ## Descripción de la propuesta tecnológica de solución.
@@ -65,5 +65,5 @@ plataforma.
 
 ## Prototipo de mediana y alta fidelidad
 
-[![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white)](https://www.figma.com/file/AqW0Z8kDvcFQ50AjWf2Xcr/Emosync?type=design&t=tECsTk9acMw7B6Gi-6)
+[![Figma Emosync](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white)](https://www.figma.com/file/AqW0Z8kDvcFQ50AjWf2Xcr/Emosync?type=design&t=tECsTk9acMw7B6Gi-6)
 
