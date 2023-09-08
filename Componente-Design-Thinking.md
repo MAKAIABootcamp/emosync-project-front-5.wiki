@@ -64,6 +64,5 @@ entre los profesionales de la psicología al crear oportunidades laborales a tra
 plataforma.
 
 ## Prototipo de mediana y alta fidelidad
-
-[![Figma Emosync](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white)](https://www.figma.com/file/AqW0Z8kDvcFQ50AjWf2Xcr/Emosync?type=design&t=tECsTk9acMw7B6Gi-6)
+Emosync Design: [![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white)](https://www.figma.com/file/AqW0Z8kDvcFQ50AjWf2Xcr/Emosync?type=design&t=tECsTk9acMw7B6Gi-6)
 
