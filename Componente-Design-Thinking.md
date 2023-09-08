@@ -34,7 +34,7 @@ psicológica desde la comodidad de sus dispositivos móviles.
 psicológica sin la necesidad de una referencia previa.
 3. Personas que desean flexibilidad en la programación de sus sesiones y la elección de
 psicólogos.
- Psicólogos:
+* Psicólogos:
 1. Profesionales de la psicología en Colombia, incluyendo aquellos con experiencia
 limitada y aquellos con más de 5 años de experiencia.
 2. Psicólogos que desean trabajar de manera independiente y establecer sus propios
